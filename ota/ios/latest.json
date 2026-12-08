@@ -1,0 +1,19 @@
+{
+  "platform": "ios",
+  "latestNativeVersion": "1.6.5",
+  "runtimeVersion": "1.6.5",
+  "otaVersion": "1.6.5-ota.5b343eb",
+  "updateId": "25037088-b66c-4d30-bf94-60916d757223",
+  "publishedAt": "2026-12-08T02:27:54.794Z",
+  "title": "ota(ui): circular avatar, liquid glass modals, and firebase ota push",
+  "highlights": [
+    "خلفيات تفاعلية بأسلوب Apple Music مستخلصة من ألوان الغلاف في الوضعين النهاري والليلي",
+    "تفاعل كامل لشاشة مشغّل الموسيقى مع Light Mode وDark Mode بسلاسة وتباين عالٍ",
+    "ترقية Albums For You بقائمة 20 ألبوم وتحديث Quick Picks عبر الضغط على العنوان",
+    "تحسين إشعارات التحديث وشريط التنبيهات لتظهر برسائل واضحة دون تكرار عشوائي"
+  ],
+  "bundleSizeBytes": 8284813,
+  "manifestUrl": "https://raouf-djmilo.github.io/speed/ota/ios/1.6.5/manifest.json",
+  "ipaUrl": "https://github.com/raouf-djmilo/speed/releases/latest/download/A7-MUSIC.ipa",
+  "releasesPageUrl": "https://github.com/raouf-djmilo/speed/releases"
+}
